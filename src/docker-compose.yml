@@ -1,0 +1,27 @@
+version: '3'
+services:
+  redis:
+    container_name: src_redis_1
+    image: redis:5.0-alpine3.15
+    entrypoint:
+     - redis-server
+     - /usr/local/etc/redis/redis.conf
+    environment:
+     - REDISCLI_AUTH=password
+    volumes:
+     - ./Configs/redis.conf:/usr/local/etc/redis/redis.conf
+    ports:
+     - "6379:6379"
+  postgres:
+    container_name: src_postgres_1
+    image: postgres:11-alpine3.15
+    environment:
+      POSTGRES_DB: csharp-db
+      POSTGRES_USER: csharp-user
+      POSTGRES_PASSWORD: csharp-password
+    volumes:
+    - ./Configs/postgresql.conf:/var/lib/postgresql/postgresql.conf
+    - ./Configs/pg_hba.conf:/var/lib/postgresql/pg_hba.conf
+    - ./Database:/docker-entrypoint-initdb.d
+    ports:
+      - "5432:5432"
