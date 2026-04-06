@@ -1,4 +1,4 @@
-#### The task
+# Bookshelf API
 ---
 Taking the role of a backend engineer, you are requested to design and develop a system that will manage books.
 
@@ -19,7 +19,7 @@ Your system should fulfil all of the following requirements:
 *Do not* use entity framework or any other ORM, use only raw sql  
 *Do not* make views, there is no need for UI  
 
-# CW2 Expanding the system
+## CW2 Expanding the system
 
 #### NOTE
 ---
