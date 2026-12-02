@@ -1,5 +1,5 @@
 # Bookshelf API
----
+
 Taking the role of a backend engineer, you are requested to design and develop a system that will manage books.
 
 A book entity must have a title, a publication date, a category, an author and the number of pages in it.
@@ -19,16 +19,8 @@ Your system should fulfil all of the following requirements:
 *Do not* use entity framework or any other ORM, use only raw sql  
 *Do not* make views, there is no need for UI  
 
-## CW2 Expanding the system
+## Expanding the system
 
-#### NOTE
----
-This is not the coursework handout. This is just a quick reference project readme.  
-Please refer to the official handout from google classroom for more details.
-
-
-#### The task
----
 Extremely pleased from your performance and the previous deliverables, the company is now requesting you to extend upon the previously submitted work.
 
 During the project briefing, the company is sharing some security concerns with you. They would like you to enhance the previous endpoints with a token based authentication system and incoming throttling (20 Requests per 2 Seconds) in order to avoid any surprises.
